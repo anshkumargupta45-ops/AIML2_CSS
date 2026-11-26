@@ -1,0 +1,7 @@
+div{
+    box-sizing: content-boxs;
+    padding: 10px;
+    border: 1px solid red;
+    height: 20px;
+    width: 500px;
+}
