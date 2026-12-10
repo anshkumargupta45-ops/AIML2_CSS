@@ -1,0 +1,26 @@
+.outer{
+    width: 530px;
+    height: 400px;
+    border: 2px solid black;
+    padding: 25px;
+    margin: auto;
+    text-align: center;
+}
+
+.inner{
+    text-align: center;
+    display: inline-block;
+    width: 120px;
+    height: 300px;
+    margin: 25px;
+
+}
+.inner1{
+    background-color: palevioletred;
+}
+.inner2{
+    background-color: aqua;
+}
+.inner3{
+    background-color: greenyellow;
+}
