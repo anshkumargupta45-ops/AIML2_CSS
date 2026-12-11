@@ -1,6 +1,6 @@
 .outer{
     width: 530px;
-    height: 400px;
+    height: 350px;
     border: 2px solid black;
     padding: 25px;
     margin: auto;
@@ -11,7 +11,7 @@
     text-align: center;
     display: inline-block;
     width: 120px;
-    height: 300px;
+    height: 250px;
     margin: 25px;
 
 }
